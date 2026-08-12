@@ -113,11 +113,6 @@ if st.session_state.ubicacion:
     latitud, longitud = st.session_state.ubicacion
     precision = st.session_state.precision
 
-
-    # =====================================================
-    # INFORMACIÓN DE UBICACIÓN
-    # =====================================================
-
     st.success(
         "Ubicación obtenida correctamente."
     )
@@ -155,10 +150,7 @@ if st.session_state.ubicacion:
             )
 
 
-    # =====================================================
-    # CANTIDAD DE ESTACIONES
-    # =====================================================
-
+    # CANTIDAD DE ESTACIONES  
     st.divider()
 
     st.subheader(
@@ -179,13 +171,9 @@ if st.session_state.ubicacion:
     st.divider()
 
     st.subheader(
-        "Corregir ubicación"
+        "Ubicación detectada"
     )
 
-    st.write(
-        "Haz clic sobre el mapa para seleccionar "
-        "manualmente tu ubicación."
-    )
 
     resultado = mostrar_mapa(
         latitud,
